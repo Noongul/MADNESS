@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b090c">
+<meta name="description" content="Discover MADNESS, an asymmetrical horror experience on Roblox. Explore the Executioners, Thrivers, lore and seasonal events.">
+<title>MADNESS — Official Game Website</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+ <a class="brand" href="#home" aria-label="Madness home"><span class="sigil" aria-hidden="true">M</span> MADNESS<span class="dot">.</span></a>
+ <button class="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+ <nav aria-label="Main navigation" id="navlinks">
+ <a href="#home">Home</a><a href="#executioners">Executioners</a><a href="#thrivers">Thrivers</a><a href="#maps">Maps</a><a href="#skins">Skins</a><a href="#lore">Lore</a><a href="#updates">Updates</a><a href="#events">Events</a><a href="#community">Community</a>
+ </nav>
+ <a href="#community" class="button small">Play on Roblox</a>
+</header>
+<main>
+<section id="home" class="hero">
+ <div class="atmosphere" aria-hidden="true"><div class="rift"></div><div class="terrain"></div><div class="fog"></div></div>
+ <div class="hero-inner">
+ <div class="eyebrow"><span class="line"></span> ASYMMETRICAL HORROR · ROBLOX · BETA</div>
+ <h1>MAD<span>NESS</span></h1>
+ <h2>THE VOID IS WAITING.</h2>
+ <p>One Executioner. A team of Thrivers. Survive the darkness, or become the reason they fear it.</p>
+ <div class="actions"><a class="button" href="#community">Play on Roblox</a><a class="button ghost" href="#executioners">Meet the characters</a></div>
+ </div>
+ <div class="hero-bottom"><span>THE VOID / UNKNOWN TERRITORY</span><span>↓ EXPLORE MADNESS</span></div>
+</section>
+<a class="event-banner" href="#events"><div class="gift" aria-hidden="true">✧</div><div><span class="eyebrow">SEASONAL EVENT</span><strong>Christmas in MADNESS</strong><span>Collect presents, complete quests and unlock Krampus at tier 20.</span></div><span class="banner-link">View event</span></a>
+<section class="section" id="executioners">
+ <div class="section-head"><div><span class="eyebrow">THE HUNT BEGINS</span><h2>Executioners<span>.</span></h2><p>Every Executioner has a different way of controlling the battlefield.</p></div><div class="controls"><label for="executioner-search">Find an Executioner</label><input id="executioner-search" type="search" placeholder="Search characters…" autocomplete="off"></div></div>
+ <div class="roster" id="executioner-roster"></div>
+</section>
+<section class="section thrivers" id="thrivers">
+ <div class="section-head"><div><span class="eyebrow">SURVIVE THE VOID</span><h2>Thrivers<span>.</span></h2><p>Work together, use your abilities and outlast the Executioner.</p></div><div class="controls"><label for="thriver-search">Find a Thriver</label><input id="thriver-search" type="search" placeholder="Search characters…" autocomplete="off"></div></div>
+ <div class="roster" id="thriver-roster"></div>
+</section>
+<section class="section" id="maps"><div class="section-head"><div><span class="eyebrow">BATTLEFIELDS</span><h2>Maps<span>.</span></h2><p>Explore the live locations and upcoming environments.</p></div></div>
+<div class="map-grid"><article><div class="map-art crossroads">CROSSROADS</div><div class="map-body"><span class="tag">LIVE</span><h3>Crossroads</h3><p>Halloween variant available.</p></div></article><article><div class="map-art themepark">THEME PARK</div><div class="map-body"><span class="tag">LIVE</span><h3>Theme Park</h3><p>Halloween variant available.</p></div></article><article><div class="map-art headquarters">ROBLOX HQ</div><div class="map-body"><span class="tag">LIVE</span><h3>Roblox HQ</h3><p>Halloween variant available.</p></div></article><article><div class="map-art trail">NIGHT TRAIL</div><div class="map-body"><span class="tag pending-tag">IN DEVELOPMENT</span><h3>Night-hike trail</h3><p>Ranger cabin, creek and ridge lookout.</p></div></article><article><div class="map-art mansion">HAUNTED MANSION</div><div class="map-body"><span class="tag pending-tag">IN DEVELOPMENT</span><h3>Haunted Mansion</h3><p>Spawns and objectives are fixed; interior playability remains unconfirmed.</p></div></article><article><div class="map-art lobby">LOBBY</div><div class="map-body"><span class="tag">LOBBY</span><h3>Main lobby</h3><p>Includes a Christmas version.</p></div></article></div></section>
+<section class="section" id="skins"><div class="section-head"><div><span class="eyebrow">COSMETICS</span><h2>Skins<span>.</span></h2><p>Browse confirmed character cosmetics and seasonal unlocks.</p></div></div>
+<div id="skin-roster" class="updates"></div></section>
+<section class="lore section" id="lore">
+ <div class="lore-art" aria-hidden="true"><div class="orb"></div><div class="lore-cross">+</div></div>
+ <div class="lore-copy"><span class="eyebrow">THE MADNESS UNIVERSE</span><h2>Beyond the<br> edge of <span>reality.</span></h2><p>Something called The Void pulls people from different places into its fractured world. Familiar faces become strangers, and old rivalries take on a new meaning.</p><div class="lore-items"><details open><summary>The Void</summary><p>A mysterious force at the center of MADNESS, connecting characters and their stories.</p></details><details><summary>Crossroads</summary><p>Crossroads is a live map, with a regular and Halloween version.</p></details><details><summary>The Banlands</summary><p>Connected to Coolki and his mysterious C00LGUI panel. His lore rewrite is in progress.</p></details><details><summary>Headless Horseman</summary><p>Once an NPC, the Horseman broke his code and became an Executioner.</p></details></div></div>
+</section>
+<section class="section" id="updates"><div class="section-head"><div><span class="eyebrow">DEVELOPMENT</span><h2>Field notes<span>.</span></h2><p>Follow the development of MADNESS.</p></div></div>
+ <div class="updates"><article><span class="tag">DEC 30, 2026</span><h3>Krampus</h3><p>The Christmas tier 20 reward is scheduled to unlock on December 30. Ability animations are still in development.</p><a href="#events">Event overview</a></article><article><span class="tag">GAMEPLAY</span><h3>Last Man Standing</h3><p>When one Thriver remains, the match enters Last Man Standing. Special matchups feature their own themes.</p></article><article><span class="tag">BETA</span><h3>MADNESS beta</h3><p>MADNESS is currently in beta. New characters, maps and cosmetics are still in development.</p></article></div>
+</section>
+<section class="section events" id="events"><div class="event-panel"><div class="snow" aria-hidden="true">✦ · ✧ · ✦</div><div><span class="eyebrow">CHRISTMAS EVENT</span><h2>Gifts from<br> the <span>Void.</span></h2><p>Find presents on maps and earn more through quests. Unlock seasonal rewards as you progress.</p><p class="note">The Christmas reward track is implemented. Krampus is the tier 20 reward, scheduled to unlock December 30, 2026.</p><a class="button" href="#community">Explore MADNESS</a></div><div class="present-art" aria-label="Decorative gift box"><div class="bow">∞</div><div class="present"></div><span>TIER 20 · KRAMPUS</span></div></div>
+<div class="event-grid"><article><h3>Find presents</h3><p>Search maps for special gifts.</p></article><article><h3>Complete quests</h3><p>Earn additional presents through event challenges.</p></article><article><h3>Unlock rewards</h3><p>Progress through reward tiers to collect seasonal cosmetics and reach Krampus at tier 20.</p></article></div><div class="halloween-note"><span class="tag">HALLOWEEN EVENT</span><h3>Haunted rewards</h3><p>Headless Horseman, Stabber Jeff, Hallowed Noob and Frankenstein Bacon. Crossroads, Theme Park and Roblox HQ each have Halloween variants.</p></div></section>
+<section class="community section" id="community"><span class="eyebrow">ENTER THE WORLD</span><h2>Join the Madness<span>.</span></h2><p>Catch up with the game and its community.</p><div class="community-links"><article><h3>Roblox</h3><p>The official game page.</p><button class="button" type="button" disabled>Game link coming soon</button></article><article><h3>Discord</h3><p>Announcements and community updates.</p><button class="button ghost" type="button" disabled>Invite link coming soon</button></article></div></section>
+</main>
+<footer><a class="brand" href="#home"><span class="sigil">M</span> MADNESS<span class="dot">.</span></a><span>Official MADNESS site · A Roblox experience</span><a href="#home">Back to top ↑</a></footer>
+<dialog id="profile"><button class="close" aria-label="Close character profile">×</button><div id="profile-content"></div></dialog>
+<script src="app.js"></script>
+</body></html>
